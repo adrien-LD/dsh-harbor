@@ -1,0 +1,4 @@
+- insert:
+    - id: harbor
+      name: 'dsh-harbor'
+      disabled: !!js "[...ctx.loader.entries()].some((e) => e.options.name === 'dsh-harbor' && e.options.id !== 'harbor' && !e.disabled)"
